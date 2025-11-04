@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sol E-commerce Prototipo - [UNIVERSIDAD]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">SOL 🌞</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar productos...">
+            <button onclick="alert('Simulando búsqueda...')">Buscar</button>
+        </div>
+        <div class="user-actions">
+            <a onclick="showLoginPopup()">👤 Iniciar Sesión / Registro</a>
+            <button onclick="toggleCart()">🛒 Carrito (<span id="cart-count">0</span>)</button>
+            <a onclick="showAdminPopup()" id="admin-link">🛠️ Panel Adin</a>
+        </div>
+    </header>
+
+    <div class="categories">
+        <a href="#Frituras" onclick="alert('Simulando filtro para que yo lleve a Frituras')">Frituras</a>
+        <a href="#Galletas" onclick="alert('Simulando filtro para que yo lleve a Galletas')">Galletas</a>
+        <a href="#Bebidas" onclick="alert('Simulando filtro para que yo lleve a Bebidas')">Bebidas</a>
+        <a href="#Dulces" onclick="alert('Simulando filtro para que yo lleve a Dulces')">Dulces</a>
+    </div>
+
+    <div class="container">
+        <h2>Productos Destacados</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <h3>Big Cola</h3>
+                <p>Mas contenido por menor precio</p>
+                <div class="price">$34.000 col</div>
+                <button onclick="addToCart('Mas contenido por menor precio', 34.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Coca Cola (1.5 mil)</h3>
+                <p>Refrescante y deliciosa</p>
+                <div class="price">$45.000 col</div>
+                <button onclick="addToCart('Coca Cola', 45.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Papas solecito</h3>
+                <p>Sabores especiales</p>
+                <div class="price">$14.000 col</div>
+                <button onclick="addToCart('Papas solecito', 14.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Gaseosa manzana</h3>
+                <p>De diferentes sabores </p>
+                <div class="price">$8.000 col </div>
+                <button onclick="addToCart('Gaseosa manzana', 8.000)">Añadir al Carrito</button>
+            </div>   
+            <div class="product-card">
+                <h3>Papas Picantosas</h3>
+                <p>Mucho Mucho picante </p>
+                <div class="price">$14.000 col </div>
+                <button onclick="addToCart('Papas Picantosas', 14.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Papas Limonsitas</h3>
+                <p>Demasiado Asído </p>
+                <div class="price">$10.000 col </div>
+                <button onclick="addToCart('Papas Limonsitas', 10.000)">Añadir al Carrito</button>
+            </div> 
+            <div class="product-card">
+                <h3>Ponimalta </h3>
+                <p>Toda la malta en uno  </p>
+                <div class="price">$7.000 col </div>
+                <button onclick="addToCart('Ponimalta', 7.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Milo</h3>
+                <p>La meta la pones tu  </p>
+                <div class="price">$6.000 col </div>
+                <button onclick="addToCart('Milo', 6.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Pepsi</h3>
+                <p>Delisiosa y Refrescante </p>
+                <div class="price">$10.000 col </div>
+                <button onclick="addToCart('Pepsi', 10.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Chocorramo</h3>
+                <p>Ponque de chocolate </p>
+                <div class="price">$4.000 col </div>
+                <button onclick="addToCart('Chocorramo', 4.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Doritos</h3>
+                <p>Todo el sabor del queso </p>
+                <div class="price">$18.000 col </div>
+                <button onclick="addToCart('Doritos', 18.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Gaseosa manzana</h3>
+                <p>Todo el sabor de la manzana </p>
+                <div class="price">$9.000 col </div>
+                <button onclick="addToCart('Gaseosa manzana', 9.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Galletas Festibal</h3>
+                <p>las mas ricas de todas </p>
+                <div class="price">$2.000 col </div>
+                <button onclick="addToCart('Galletas Festibal', 2.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Papas de pollo</h3>
+                <p>Todo el sabor del pollo </p>
+                <div class="price">$11.000 col </div>
+                <button onclick="addToCart('Papas de pollo', 11.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Chococrispis</h3>
+                <p>Granos de arroz cubiertos de chocolate </p>
+                <div class="price">$5.000 col </div>
+                <button onclick="addToCart('Chococrispis', 5.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Gomas trululu</h3>
+                <p>De todas las formas y sabores </p>
+                <div class="price">$3.000 col </div>
+                <button onclick="addToCart('Gomas trululu', 3.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Papas de tomate</h3>
+                <p>Todo el sabor del tomate </p>
+                <div class="price">$9.000 col </div>
+                <button onclick="addToCart('Papas de tomate', 9.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Jugo HIT</h3>
+                <p>Un porducto natural  </p>
+                <div class="price">$6.000 col </div>
+                <button onclick="addToCart('Jugo HIT', 6.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Yogurt Alpina</h3>
+                <p>Cremosos y Delisioso </p>
+                <div class="price">$9.000 col </div>
+                <button onclick="addToCart('Yogurt Alpina', 9.000)">Añadir al Carrito</button>
+            </div>
+            <div class="product-card">
+                <h3>Flips</h3>
+                <p>Rellenos de chocolate </p>
+                <div class="price">$9.000 col </div>
+                <button onclick="addToCart('Flips', 9.000)">Añadir al Carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Pedido</h3>
+            <button onclick="toggleCart()">❌</button>
+        </div>
+        <div id="cart-items">
+            </div>
+        <hr>
+        <p>Subtotal: <strong id="cart-total">$0.00</strong></p>
+        <button id="checkout-btn" onclick="simulateCheckout()">Simular Pago y Pedido</button>
+    </div>
+
+    <div id="notification">
+        ✅ ¡Compra simulada con éxito! Recibirás tu pedido en 48h.
+    </div>
+
+    <div id="login-popup" class="popup">
+        <div class="popup-content">
+            <h2>Simulación de Login/Registro</h2>
+            <input type="email" placeholder="Correo Electrónico" required>
+            <input type="password" placeholder="Contraseña" required>
+            <button onclick="alert('Simulación: Usuario Logueado/Registrado'); closePopup()">Ingresar / Registrar</button>
+            <p style="margin-top: 15px;">**Funcionalidad para el prototipo.**</p>
+            <button onclick="closePopup()">Cerrar</button>
+        </div>
+    </div>
+
+    <div id="admin-popup" class="popup">
+        <div class="popup-content">
+            <h2>Panel Administrativo de Sol</h2>
+            <p><strong>Gestión de Usuarios:</strong> Simulado que  Hay 1.200 usuarios registrados.</p>
+            <p><strong>Gestión de Productos:</strong> Simulado que hay mas de 20 productos en stock. (Se puede Añadir/Editar productos.)</p>
+            <p style="margin-top: 15px;">Aca se puede ver todo lo que se vende y se compra de la pagina de manera administrativa y mas facil</p>
+            <button onclick="closePopup()">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
